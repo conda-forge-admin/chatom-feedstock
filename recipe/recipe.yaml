@@ -13,6 +13,9 @@ build:
   script: python -m pip install . -vv --no-deps --no-build-isolation
   noarch: python
   number: 0
+  python:
+    entry_points:
+      - chatom-mcp = chatom.mcp.cli:main
 
 requirements:
   host:
